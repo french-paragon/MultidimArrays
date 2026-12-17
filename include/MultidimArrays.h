@@ -167,6 +167,7 @@ public:
 
 	typedef std::array<array_size_t, nDim> ShapeBlock;
 	typedef T ScalarT;
+    static constexpr array_size_t Dimensions = nDim;
 
 	class IndexBlock : public ShapeBlock {
 	public:
